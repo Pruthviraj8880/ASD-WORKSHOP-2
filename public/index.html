@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Minimal Razorpay test checkout demo">
+  <title>Razorpay Checkout Demo</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="https://checkout.razorpay.com/v1/checkout.js" defer></script>
+  <script src="/script.js" defer></script>
+</head>
+<body>
+  <main class="card">
+    <div class="brand-mark" aria-hidden="true">₹</div>
+    <p class="eyebrow">SECURE CHECKOUT DEMO</p>
+    <h1>Make a test payment</h1>
+    <p class="intro">Enter an amount to open Razorpay Checkout in test mode.</p>
+    <form id="payment-form">
+      <label for="amount">Amount <span>(INR)</span></label>
+      <div class="amount-field"><span aria-hidden="true">₹</span><input id="amount" name="amount" type="number" min="1" step="0.01" placeholder="500.00" required></div>
+      <button id="pay-button" type="submit">Pay now <span aria-hidden="true">→</span></button>
+    </form>
+    <p id="status" class="status" role="status" aria-live="polite"></p>
+    <p class="footnote">Test mode only · No real money is charged</p>
+  </main>
+</body>
+</html>
